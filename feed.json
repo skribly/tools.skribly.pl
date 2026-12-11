@@ -1,0 +1,150 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "New Skribly tools",
+  "home_page_url": "https://tools.skribly.pl/",
+  "feed_url": "https://tools.skribly.pl/feed.json",
+  "description": "The Skribly tools that are live today: sites, apps, libraries and more, each with its status and a link.",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://tools.skribly.pl/tool/agent-skills/",
+      "url": "https://tools.skribly.pl/tool/agent-skills/",
+      "external_url": "https://github.com/skribly/agent-skills",
+      "title": "agent-skills",
+      "summary": "58 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more.",
+      "content_text": "58 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Command-line tool",
+        "Experimental"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/agent/",
+      "url": "https://tools.skribly.pl/tool/agent/",
+      "external_url": "https://agent.skribly.pl/",
+      "title": "Skribly Agent",
+      "summary": "A desktop app that runs the coding agents you already have, such as Claude Code, Codex, Cursor and Gemini, side by side, with tracker tasks, git, pipelines, skills, audits and a preview browser in one window. Everything runs locally, on macOS, Windows and Linux.",
+      "content_text": "A desktop app that runs the coding agents you already have, such as Claude Code, Codex, Cursor and Gemini, side by side, with tracker tasks, git, pipelines, skills, audits and a preview browser in one window. Everything runs locally, on macOS, Windows and Linux.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "App",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/status/",
+      "url": "https://tools.skribly.pl/tool/status/",
+      "external_url": "https://status.skribly.pl/",
+      "title": "Skribly Status",
+      "summary": "The state of every public Skribly site, checked at each build and rebuilt on a schedule, with the incidents written by hand and their RSS and JSON feeds.",
+      "content_text": "The state of every public Skribly site, checked at each build and rebuilt on a schedule, with the incidents written by hand and their RSS and JSON feeds.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/tools/",
+      "url": "https://tools.skribly.pl/tool/tools/",
+      "external_url": "https://tools.skribly.pl/",
+      "title": "Skribly Tools",
+      "summary": "This catalogue: every Skribly tool that is live or experimental, with a page each, search by capability and a feed of new tools.",
+      "content_text": "This catalogue: every Skribly tool that is live or experimental, with a page each, search by capability and a feed of new tools.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/trust/",
+      "url": "https://tools.skribly.pl/tool/trust/",
+      "external_url": "https://trust.skribly.pl/",
+      "title": "Skribly Trust Centre",
+      "summary": "The security, privacy, data-processing, subprocessors and accessibility statements of Skribly, what each public part stores, the licences and security.txt.",
+      "content_text": "The security, privacy, data-processing, subprocessors and accessibility statements of Skribly, what each public part stores, the licences and security.txt.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/docs/",
+      "url": "https://tools.skribly.pl/tool/docs/",
+      "external_url": "https://docs.skribly.pl/",
+      "title": "Skribly Docs",
+      "summary": "The documentation of Skribly: how to install and use Skribly Agent, agent-skills and Skribly Tracker, the Tracker's REST API and the UI kit. It documents only what exists.",
+      "content_text": "The documentation of Skribly: how to install and use Skribly Agent, agent-skills and Skribly Tracker, the Tracker's REST API and the UI kit. It documents only what exists.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/projects/",
+      "url": "https://tools.skribly.pl/tool/projects/",
+      "external_url": "https://projects.skribly.pl/",
+      "title": "Skribly Projects",
+      "summary": "A page per Skribly project and per part, with buttons to see and download each; a button that leads to nothing public yet is shown disabled.",
+      "content_text": "A page per Skribly project and per part, with buttons to see and download each; a button that leads to nothing public yet is shown disabled.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "Experimental"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/tracker/",
+      "url": "https://tools.skribly.pl/tool/tracker/",
+      "external_url": "https://tracker.skribly.pl/",
+      "title": "Skribly Tracker",
+      "summary": "The issue tracker of Skribly, in the browser and inside Skribly Agent: projects, issues with keys like AGENT-12, Kanban boards and comments, with a REST API designed for coding agents as much as for people.",
+      "content_text": "The issue tracker of Skribly, in the browser and inside Skribly Agent: projects, issues with keys like AGENT-12, Kanban boards and comments, with a REST API designed for coding agents as much as for people.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "App",
+        "Experimental"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/ui/",
+      "url": "https://tools.skribly.pl/tool/ui/",
+      "external_url": "https://ui.skribly.pl/",
+      "title": "Skribly UI",
+      "summary": "The shared look of Skribly: one set of design tokens, plain CSS for any page, React components for the apps and the Astro site kit of the Skribly sites.",
+      "content_text": "The shared look of Skribly: one set of design tokens, plain CSS for any page, React components for the apps and the Astro site kit of the Skribly sites.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Library",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/website/",
+      "url": "https://tools.skribly.pl/tool/website/",
+      "external_url": "https://skribly.pl/",
+      "title": "skribly.pl",
+      "summary": "The website of the Skribly ecosystem: what Skribly is, its products and how they fit together.",
+      "content_text": "The website of the Skribly ecosystem: what Skribly is, its products and how they fit together.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Site",
+        "In production"
+      ],
+      "language": "en"
+    }
+  ]
+}

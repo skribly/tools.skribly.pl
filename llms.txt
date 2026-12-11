@@ -1,0 +1,38 @@
+# Skribly Tools
+
+> The Skribly tools that are live today: sites, apps, libraries and more, each with its status and a link.
+
+The sites, apps and libraries of Skribly that are live today, each with its status and a link. This list is generated from the Skribly product registry at build time. A product appears once it is live or in an experimental release. Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source. Every page is also available in Polish under /pl/.
+
+## Pages
+
+- [Skribly tools](https://tools.skribly.pl/): The Skribly tools that are live today: sites, apps, libraries and more, each with its current status and a direct link. Find the tool you need here. Polish: https://tools.skribly.pl/pl/
+
+## Sites
+
+- [skribly.pl](https://tools.skribly.pl/tool/website/): In production. The website of the Skribly ecosystem: what Skribly is, its products and how they fit together. Address: https://skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/website/
+- [Skribly Docs](https://tools.skribly.pl/tool/docs/): In production. The documentation of Skribly: how to install and use Skribly Agent, agent-skills and Skribly Tracker, the Tracker's REST API and the UI kit. It documents only what exists. Address: https://docs.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/docs/
+- [Skribly Tools](https://tools.skribly.pl/tool/tools/): In production. This catalogue: every Skribly tool that is live or experimental, with a page each, search by capability and a feed of new tools. Address: https://tools.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/tools/
+- [Skribly Status](https://tools.skribly.pl/tool/status/): In production. The state of every public Skribly site, checked at each build and rebuilt on a schedule, with the incidents written by hand and their RSS and JSON feeds. Address: https://status.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/status/
+- [Skribly Trust Centre](https://tools.skribly.pl/tool/trust/): In production. The security, privacy, data-processing, subprocessors and accessibility statements of Skribly, what each public part stores, the licences and security.txt. Address: https://trust.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/trust/
+- [Skribly Projects](https://tools.skribly.pl/tool/projects/): Experimental. A page per Skribly project and per part, with buttons to see and download each; a button that leads to nothing public yet is shown disabled. Address: https://projects.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/projects/
+
+## Apps
+
+- [Skribly Agent](https://tools.skribly.pl/tool/agent/): In production. A desktop app that runs the coding agents you already have, such as Claude Code, Codex, Cursor and Gemini, side by side, with tracker tasks, git, pipelines, skills, audits and a preview browser in one window. Everything runs locally, on macOS, Windows and Linux. Address: https://agent.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/agent/
+- [Skribly Tracker](https://tools.skribly.pl/tool/tracker/): Experimental. The issue tracker of Skribly, in the browser and inside Skribly Agent: projects, issues with keys like AGENT-12, Kanban boards and comments, with a REST API designed for coding agents as much as for people. Address: https://tracker.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/tracker/
+
+## Libraries
+
+- [Skribly UI](https://tools.skribly.pl/tool/ui/): In production. The shared look of Skribly: one set of design tokens, plain CSS for any page, React components for the apps and the Astro site kit of the Skribly sites. Address: https://ui.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/ui/
+
+## Command-line tools
+
+- [agent-skills](https://tools.skribly.pl/tool/agent-skills/): Experimental. 58 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more. Address: https://github.com/skribly/agent-skills Polish: https://tools.skribly.pl/pl/narzedzie/agent-skills/
+
+## Optional
+
+- [New Skribly tools](https://tools.skribly.pl/feed.xml): RSS 2.0; JSON Feed: https://tools.skribly.pl/feed.json. Polish: https://tools.skribly.pl/pl/feed.xml
+- [skribly.pl](https://skribly.pl/llms.txt): the index of the whole Skribly ecosystem for language models.
+- [docs.skribly.pl](https://docs.skribly.pl/llms.txt): the documentation of the Skribly products for language models.
+- [Licences](https://tools.skribly.pl/licenses/): The open source software and fonts that this site ships, each with its licence and its licence text. Polish: https://tools.skribly.pl/pl/licencje/

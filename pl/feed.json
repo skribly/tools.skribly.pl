@@ -1,0 +1,150 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Nowe narzędzia Skribly",
+  "home_page_url": "https://tools.skribly.pl/pl/",
+  "feed_url": "https://tools.skribly.pl/pl/feed.json",
+  "description": "Narzędzia Skribly działające dziś: strony, aplikacje, biblioteki i inne, każde z oznaczeniem stanu i odnośnikiem.",
+  "language": "pl",
+  "items": [
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/agent-skills/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/agent-skills/",
+      "external_url": "https://github.com/skribly/agent-skills",
+      "title": "agent-skills",
+      "summary": "58 przenośnych skilli, które prowadzą agentów AI do programowania od zadania w trackerze do sprawdzonego i przetestowanego commita, z jednym instalatorem dla Claude Code, Codex, Cursora, Gemini CLI i innych.",
+      "content_text": "58 przenośnych skilli, które prowadzą agentów AI do programowania od zadania w trackerze do sprawdzonego i przetestowanego commita, z jednym instalatorem dla Claude Code, Codex, Cursora, Gemini CLI i innych.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Narzędzie wiersza poleceń",
+        "Eksperymentalne"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/agent/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/agent/",
+      "external_url": "https://agent.skribly.pl/",
+      "title": "Skribly Agent",
+      "summary": "Aplikacja na komputer, która uruchamia obok siebie agentów AI do programowania, których już masz, takich jak Claude Code, Codex, Cursor i Gemini, z zadaniami z trackera, gitem, pipeline’ami, skillami, audytami i przeglądarką podglądu w jednym oknie. Wszystko działa lokalnie, na macOS, Windows i Linuksie.",
+      "content_text": "Aplikacja na komputer, która uruchamia obok siebie agentów AI do programowania, których już masz, takich jak Claude Code, Codex, Cursor i Gemini, z zadaniami z trackera, gitem, pipeline’ami, skillami, audytami i przeglądarką podglądu w jednym oknie. Wszystko działa lokalnie, na macOS, Windows i Linuksie.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Aplikacja",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/status/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/status/",
+      "external_url": "https://status.skribly.pl/",
+      "title": "Skribly Status",
+      "summary": "Stan każdej publicznej strony Skribly, sprawdzany przy każdym budowaniu i odświeżany według harmonogramu, z incydentami opisanymi ręcznie i ich kanałami RSS i JSON.",
+      "content_text": "Stan każdej publicznej strony Skribly, sprawdzany przy każdym budowaniu i odświeżany według harmonogramu, z incydentami opisanymi ręcznie i ich kanałami RSS i JSON.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/tools/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/tools/",
+      "external_url": "https://tools.skribly.pl/",
+      "title": "Skribly Tools",
+      "summary": "Ten katalog: każde narzędzie Skribly, które działa albo jest eksperymentalne, ze stroną dla każdego, wyszukiwaniem po możliwościach i kanałem nowych narzędzi.",
+      "content_text": "Ten katalog: każde narzędzie Skribly, które działa albo jest eksperymentalne, ze stroną dla każdego, wyszukiwaniem po możliwościach i kanałem nowych narzędzi.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/trust/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/trust/",
+      "external_url": "https://trust.skribly.pl/",
+      "title": "Skribly Trust Centre",
+      "summary": "Oświadczenia Skribly o bezpieczeństwie, prywatności, przetwarzaniu danych, podmiotach przetwarzających i dostępności, to, co przechowuje każda publiczna część, licencje i security.txt.",
+      "content_text": "Oświadczenia Skribly o bezpieczeństwie, prywatności, przetwarzaniu danych, podmiotach przetwarzających i dostępności, to, co przechowuje każda publiczna część, licencje i security.txt.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/docs/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/docs/",
+      "external_url": "https://docs.skribly.pl/",
+      "title": "Skribly Docs",
+      "summary": "Dokumentacja Skribly: jak zainstalować i używać Skribly Agent, agent-skills i Skribly Tracker, REST API Trackera i zestaw UI. Opisuje tylko to, co istnieje.",
+      "content_text": "Dokumentacja Skribly: jak zainstalować i używać Skribly Agent, agent-skills i Skribly Tracker, REST API Trackera i zestaw UI. Opisuje tylko to, co istnieje.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/projects/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/projects/",
+      "external_url": "https://projects.skribly.pl/",
+      "title": "Skribly Projects",
+      "summary": "Strona dla każdego projektu Skribly i każdej jego części, z przyciskami, aby je zobaczyć i pobrać; przycisk, który nie prowadzi jeszcze do niczego publicznego, jest wyłączony.",
+      "content_text": "Strona dla każdego projektu Skribly i każdej jego części, z przyciskami, aby je zobaczyć i pobrać; przycisk, który nie prowadzi jeszcze do niczego publicznego, jest wyłączony.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "Eksperymentalne"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/tracker/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/tracker/",
+      "external_url": "https://tracker.skribly.pl/",
+      "title": "Skribly Tracker",
+      "summary": "Tracker zadań Skribly, w przeglądarce i w Skribly Agent: projekty, zadania z kluczami takimi jak AGENT-12, tablice Kanban i komentarze, z REST API zaprojektowanym tak samo dla agentów AI, jak dla ludzi.",
+      "content_text": "Tracker zadań Skribly, w przeglądarce i w Skribly Agent: projekty, zadania z kluczami takimi jak AGENT-12, tablice Kanban i komentarze, z REST API zaprojektowanym tak samo dla agentów AI, jak dla ludzi.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Aplikacja",
+        "Eksperymentalne"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/ui/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/ui/",
+      "external_url": "https://ui.skribly.pl/",
+      "title": "Skribly UI",
+      "summary": "Wspólny wygląd Skribly: jeden zestaw tokenów projektowych, zwykły CSS dla każdej strony, komponenty React dla aplikacji i zestaw Astro dla stron Skribly.",
+      "content_text": "Wspólny wygląd Skribly: jeden zestaw tokenów projektowych, zwykły CSS dla każdej strony, komponenty React dla aplikacji i zestaw Astro dla stron Skribly.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Biblioteka",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/website/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/website/",
+      "external_url": "https://skribly.pl/",
+      "title": "skribly.pl",
+      "summary": "Strona ekosystemu Skribly: czym jest Skribly, jakie ma produkty i jak się ze sobą łączą.",
+      "content_text": "Strona ekosystemu Skribly: czym jest Skribly, jakie ma produkty i jak się ze sobą łączą.",
+      "date_published": "2026-11-11T00:00:00.000Z",
+      "tags": [
+        "Strona",
+        "W produkcji"
+      ],
+      "language": "pl"
+    }
+  ]
+}

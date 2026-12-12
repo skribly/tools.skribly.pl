@@ -7,6 +7,34 @@
   "language": "pl",
   "items": [
     {
+      "id": "https://tools.skribly.pl/pl/narzedzie/api/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/api/",
+      "external_url": "https://api.skribly.pl/",
+      "title": "Skribly API",
+      "summary": "Jeden publiczny adres REST API aplikacji Skribly: każda ścieżka trafia do aplikacji, do której należy, a /api/manifest wymienia aplikacje, które obsługuje.",
+      "content_text": "Jeden publiczny adres REST API aplikacji Skribly: każda ścieżka trafia do aplikacji, do której należy, a /api/manifest wymienia aplikacje, które obsługuje.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Aplikacja",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
+      "id": "https://tools.skribly.pl/pl/narzedzie/dc/",
+      "url": "https://tools.skribly.pl/pl/narzedzie/dc/",
+      "external_url": "https://dc.skribly.pl/",
+      "title": "Skribly on Discord",
+      "summary": "Krótki adres serwera Skribly na Discordzie, gdzie osoby, które budują Skribly, rozmawiają ze wszystkimi, którzy z niego korzystają.",
+      "content_text": "Krótki adres serwera Skribly na Discordzie, gdzie osoby, które budują Skribly, rozmawiają ze wszystkimi, którzy z niego korzystają.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Krótki adres",
+        "W produkcji"
+      ],
+      "language": "pl"
+    },
+    {
       "id": "https://tools.skribly.pl/pl/narzedzie/agent-skills/",
       "url": "https://tools.skribly.pl/pl/narzedzie/agent-skills/",
       "external_url": "https://github.com/skribly/agent-skills",
@@ -114,7 +142,7 @@
       "date_published": "2026-11-11T00:00:00.000Z",
       "tags": [
         "Aplikacja",
-        "Eksperymentalne"
+        "W produkcji"
       ],
       "language": "pl"
     },

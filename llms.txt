@@ -20,7 +20,8 @@ The sites, apps and libraries of Skribly that are live today, each with its stat
 ## Apps
 
 - [Skribly Agent](https://tools.skribly.pl/tool/agent/): In production. A desktop app that runs the coding agents you already have, such as Claude Code, Codex, Cursor and Gemini, side by side, with tracker tasks, git, pipelines, skills, audits and a preview browser in one window. Everything runs locally, on macOS, Windows and Linux. Address: https://agent.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/agent/
-- [Skribly Tracker](https://tools.skribly.pl/tool/tracker/): Experimental. The issue tracker of Skribly, in the browser and inside Skribly Agent: projects, issues with keys like AGENT-12, Kanban boards and comments, with a REST API designed for coding agents as much as for people. Address: https://tracker.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/tracker/
+- [Skribly Tracker](https://tools.skribly.pl/tool/tracker/): In production. The issue tracker of Skribly, in the browser and inside Skribly Agent: projects, issues with keys like AGENT-12, Kanban boards and comments, with a REST API designed for coding agents as much as for people. Address: https://tracker.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/tracker/
+- [Skribly API](https://tools.skribly.pl/tool/api/): In production. One public address for the REST APIs of the Skribly apps: each path goes to the app that owns it, and /api/manifest lists the apps it routes. Address: https://api.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/api/
 
 ## Libraries
 
@@ -29,6 +30,10 @@ The sites, apps and libraries of Skribly that are live today, each with its stat
 ## Command-line tools
 
 - [agent-skills](https://tools.skribly.pl/tool/agent-skills/): Experimental. 58 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more. Address: https://github.com/skribly/agent-skills Polish: https://tools.skribly.pl/pl/narzedzie/agent-skills/
+
+## Short addresses
+
+- [Skribly on Discord](https://tools.skribly.pl/tool/dc/): In production. The short address of the Skribly Discord server, where the people who build Skribly talk with everyone who uses it. Address: https://dc.skribly.pl/ Polish: https://tools.skribly.pl/pl/narzedzie/dc/
 
 ## Optional
 

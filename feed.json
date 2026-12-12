@@ -7,6 +7,34 @@
   "language": "en",
   "items": [
     {
+      "id": "https://tools.skribly.pl/tool/api/",
+      "url": "https://tools.skribly.pl/tool/api/",
+      "external_url": "https://api.skribly.pl/",
+      "title": "Skribly API",
+      "summary": "One public address for the REST APIs of the Skribly apps: each path goes to the app that owns it, and /api/manifest lists the apps it routes.",
+      "content_text": "One public address for the REST APIs of the Skribly apps: each path goes to the app that owns it, and /api/manifest lists the apps it routes.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "App",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "https://tools.skribly.pl/tool/dc/",
+      "url": "https://tools.skribly.pl/tool/dc/",
+      "external_url": "https://dc.skribly.pl/",
+      "title": "Skribly on Discord",
+      "summary": "The short address of the Skribly Discord server, where the people who build Skribly talk with everyone who uses it.",
+      "content_text": "The short address of the Skribly Discord server, where the people who build Skribly talk with everyone who uses it.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Short address",
+        "In production"
+      ],
+      "language": "en"
+    },
+    {
       "id": "https://tools.skribly.pl/tool/agent-skills/",
       "url": "https://tools.skribly.pl/tool/agent-skills/",
       "external_url": "https://github.com/skribly/agent-skills",
@@ -114,7 +142,7 @@
       "date_published": "2026-11-11T00:00:00.000Z",
       "tags": [
         "App",
-        "Experimental"
+        "In production"
       ],
       "language": "en"
     },

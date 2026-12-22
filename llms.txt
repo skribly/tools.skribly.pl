@@ -29,7 +29,7 @@ The sites, apps and libraries of Skribly that are live today, each with its stat
 
 ## Command-line tools
 
-- [agent-skills](https://tools.skribly.pl/tool/agent-skills/): Experimental. 58 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more. Address: https://github.com/skribly/agent-skills Polish: https://tools.skribly.pl/pl/narzedzie/agent-skills/
+- [agent-skills](https://tools.skribly.pl/tool/agent-skills/): Experimental. 60 portable skills that take AI coding agents from a tracker ticket to a reviewed, tested commit, with one installer for Claude Code, Codex, Cursor, Gemini CLI and more. Address: https://github.com/skribly/agent-skills Polish: https://tools.skribly.pl/pl/narzedzie/agent-skills/
 
 ## Short addresses
 
